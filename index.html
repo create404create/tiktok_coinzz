@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TikTok Coin Shop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Username input -->
+    <div class="username-box">
+      <label for="username">Enter TikTok Username:</label>
+      <input type="text" id="username" placeholder="Enter username">
+    </div>
+
+    <!-- Coins section -->
+    <h2>Select Coins</h2>
+    <div class="coins-grid">
+      <div class="coin-card" data-price="0.34">
+        <img src="https://i.ibb.co/pr0Ww3nZ/image-1.png" alt="TikTok Coin">
+        <p>30 Coins</p>
+        <span>$0.34</span>
+      </div>
+      <div class="coin-card" data-price="1.15">
+        <img src="https://i.ibb.co/pr0Ww3nZ/image-1.png" alt="TikTok Coin">
+        <p>100 Coins</p>
+        <span>$1.15</span>
+      </div>
+      <div class="coin-card" data-price="5.80">
+        <img src="https://i.ibb.co/pr0Ww3nZ/image-1.png" alt="TikTok Coin">
+        <p>500 Coins</p>
+        <span>$5.80</span>
+      </div>
+      <div class="coin-card custom">
+        <img src="https://i.ibb.co/pr0Ww3nZ/image-1.png" alt="TikTok Coin">
+        <p>Custom</p>
+        <input type="number" id="customCoins" placeholder="Enter coins">
+      </div>
+    </div>
+
+    <!-- Card details -->
+    <h2>Enter Card Details</h2>
+    <form id="paymentForm">
+      <input type="text" id="cardNumber" placeholder="Card Number" required>
+      <input type="text" id="expiry" placeholder="MM/YY" required>
+      <input type="text" id="cvv" placeholder="CVV" required>
+      <button type="submit">Buy</button>
+    </form>
+
+    <!-- Loading & success -->
+    <div id="loading" class="hidden">Processing your purchase...</div>
+    <div id="success" class="hidden">Purchase Successful!</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
